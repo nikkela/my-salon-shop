@@ -3,7 +3,9 @@
   "name": "my-salon-shop",
   "main": "src/worker.js",
   "compatibility_date": "2025-09-01",
-  "workers_dev": true,
+  // The public link is https://saundarya-salon.pages.dev (a Pages project that forwards here
+  // through a service binding). Keep the *.workers.dev link off.
+  "workers_dev": false,
   "vars": {
     // One-click / bypass sign in. Set to "false" before going live.
     "QUICK_LOGIN": "true"
