@@ -1,5 +1,5 @@
 {
-  "name": "my-salon-shop",
+  "name": "charu-unisex-saloon",
   "version": "1.0.0",
   "description": "Salon website with customer accounts, one-click login, slot booking and an admin console. Runs on Cloudflare Workers + D1.",
   "private": true,

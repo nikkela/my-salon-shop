@@ -1,9 +1,9 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "my-salon-shop",
+  "name": "charu-unisex-saloon",
   "main": "src/worker.js",
   "compatibility_date": "2025-09-01",
-  // The public link is https://saundarya-salon.pages.dev (a Pages project that forwards here
+  // The public link is https://charu-unisex-saloon.pages.dev (a Pages project that forwards here
   // through a service binding). Keep the *.workers.dev link off.
   "workers_dev": false,
   "vars": {
@@ -13,8 +13,8 @@
   "d1_databases": [
     {
       "binding": "DB",
-      "database_name": "salon-db",
-      "database_id": "ac2bb0d5-b173-475b-ab5f-0c401434d8a2",
+      "database_name": "charu-salon-db",
+      "database_id": "2337f998-7205-471f-8239-f821e1d181ba",
       "migrations_dir": "migrations"
     }
   ]

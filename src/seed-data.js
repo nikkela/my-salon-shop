@@ -1,7 +1,7 @@
 // Default salon content (Indian salon). Everything here can be changed later from the admin console.
 
 export const DEFAULT_SETTINGS = {
-  salon_name: 'Saundarya Salon & Spa',
+  salon_name: 'Charu Unisex Saloon',
   tagline: 'Hair. Skin. Glow.',
   logo: '',
   logo_color: 'rose',
@@ -12,7 +12,7 @@ export const DEFAULT_SETTINGS = {
   whatsapp: '+91 95719 30793',
   instagram: '',
   map_url: '',
-  email: 'hello@saundarya.example',
+  email: 'hello@charu.example',
   currency: 'INR',
   timezone: 'Asia/Kolkata',
   slot_interval: 25,
